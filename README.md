@@ -92,6 +92,6 @@ ros2 run speed_profiler speed_to_drive_node.py
 
 ## 참고 자료
 
-- (논문 제목), 국민대학교
+- 국민대학교 mpc 논문
 - [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics)
 - [F1TENTH Gym](https://github.com/f1tenth/f1tenth_gym)
